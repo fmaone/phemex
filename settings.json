@@ -1,0 +1,18 @@
+{
+  "phemex_api_key": "44f95189-51ed-4e1a-8f95-8e28aae7ade2",
+  "phemex_api_secret": "_2HLT4EClUjzOD4ofeq84EKYUrmaPa6rOPHqAHU6zdY5YzlmMmVmOS0yOWFlLTRhZGMtYTgxNi1lYmJkZjIxMmNiMGU",
+  "use_testnet": true,
+  "enable_shorts": true,
+  "leverage": 10,
+  "position_pct": 0.5,
+  "kelt_period": 20,
+  "kelt_mult": 2.5,
+  "atr_sl_mult": 1.5,
+  "atr_tp_scale": 1.0,
+  "adx_min": 18,
+  "ema_trend_thr": 0.5,
+  "skip_weekend": true,
+  "poll_secs": 15,
+  "backtest_days": 180,
+  "backtest_lev": 10
+}
